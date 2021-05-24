@@ -33,6 +33,19 @@ $array = [...]; //array associativo
 $columns = array_keys($array[0]);
 ```
 
+### Generare un file da far scaricare al client
+
+```php
+// direttive header
+header('Content-Type: text/csv; charset=utf-8');
+header('Content-Disposition: attachment; filename=nomefile.csv');
+
+// apro il buffer output di php
+$output = fopen('php://output', 'w');
+
+//srivo il contenuto sul buffer $output
+//...
+```
 
 
 
