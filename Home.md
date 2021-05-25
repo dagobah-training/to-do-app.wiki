@@ -2,7 +2,7 @@
 
 ## Pagine utili
 
-[[Composer---gestire-le-dipendenze-in-PHP]|Composer]
+[[Composer---gestire-le-dipendenze-in-PHP|Composer]]
 
 ## Librerie utilizzate
 
